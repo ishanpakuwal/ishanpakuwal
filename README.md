@@ -12,7 +12,7 @@ I'm a software engineer at Microsoft, working on the infrastructure that runs ba
 
 - **[Solving Machine Learning Problems](https://arxiv.org/abs/2107.01238)**: Best Student Paper, ACML 2021.
 - **[Preference alignment on Anthropic HH](https://github.com/ishanpakuwal/alignmentofpreferences)**: SFT and DPO on a small GPT, for Stanford CS329H.
-- **[Incubate Nepal](https://github.com/incubate-nepal/incubate-nepal-website)**: project-based learning for high school students in Nepal.
+- **[Incubate Nepal](https://github.com/incubate-nepal/incubate-nepal-website)**: organizer (2024 to 2025) and mentor (2023, on the HamroGPT student project) for a project-based learning program for high school students in Nepal.
 
 ### Elsewhere
 
