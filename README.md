@@ -5,7 +5,7 @@ I'm a software engineer at Microsoft, working on the infrastructure that runs ba
 ### Now
 
 - **SPAR research**: tasks where the cheapest way for an agent to pass the tests is to weaken security, and a study of whether its final report says so. Paper in progress.
-- **[agent-flowguard](https://github.com/ishanpakuwal/agent-flowguard)**: a guardrail that stops coding agents from carrying private repo data into public places, tested on 41 labeled sessions.
+- **[agent-flowguard](https://github.com/ishanpakuwal/agent-flowguard)**: a guardrail that stops coding agents from carrying private repo data into public places.
 - **[Ronna Labs](https://ronnalabs.ai)**: helping local small businesses adopt AI.
 
 ### Before
